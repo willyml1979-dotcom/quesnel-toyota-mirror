@@ -1,7 +1,7 @@
 {
   "dealership": "Quesnel Toyota",
-  "generated_at": "2026-11-18T21:32:20",
-  "vehicle_count": 34,
+  "generated_at": "2026-12-10T14:18:47",
+  "vehicle_count": 31,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -116,36 +116,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota 4Runner Limited",
-      "vin": "JTEVA5BR0T5000000",
-      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/new/0a7d69ed7d29.html",
+      "name": "2026 Toyota Corolla Cross XLE AWD",
+      "vin": "7MUDAABG9TV209646",
+      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/new/6732dbb9aa2f.html",
       "year": 2026,
       "make": "Toyota",
-      "model": "4Runner",
+      "model": "Corolla Cross",
       "condition": "new",
-      "price": 73056.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota 4Runner Hybrid TRD Off-Road",
-      "vin": "JTEVB5BR3T5060060",
-      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/new/b13acbe9592c.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "4Runner Hybrid",
-      "condition": "new",
-      "price": 72878.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota 4Runner Limited",
-      "vin": "JTEVA5BR2T5173372",
-      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/new/a554beb3d7da.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "4Runner",
-      "condition": "new",
-      "price": 73665.0,
+      "price": 41191.0,
       "price_currency": "CAD"
     },
     {
@@ -171,17 +149,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota RAV4 Plug-In Hybrid GR Sport",
-      "vin": "JTM7ERAV6TD033001",
-      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/new/5d778102e848.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "RAV4 Plug-In Hybrid",
-      "condition": "new",
-      "price": 61467.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Toyota Sienna XSE All Wheel Drive",
       "vin": "5TDGSKFC4TS281923",
       "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/new/cd047badbc37.html",
@@ -199,7 +166,9 @@
       "year": 2026,
       "make": "Toyota",
       "model": "Sienna",
-      "condition": "new"
+      "condition": "new",
+      "price": 61323.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2026 Toyota Tacoma Hybrid Limited",
@@ -213,15 +182,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Tacoma Hybrid TRD Pro",
-      "vin": "3TYLC5LN0TT000000",
-      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/new/9b640149eba6.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tacoma Hybrid",
-      "condition": "new"
-    },
-    {
       "name": "2026 Toyota Tacoma TRD Off-Road+",
       "vin": "3TYLB5JN5TT159813",
       "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/new/7dfdc6d1988c.html",
@@ -230,6 +190,17 @@
       "model": "Tacoma",
       "condition": "new",
       "price": 59850.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Tacoma",
+      "vin": "3TYLB5JN5TT159813",
+      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/new/ffcaf9307367.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Tacoma",
+      "condition": "new",
+      "price": 58718.0,
       "price_currency": "CAD"
     },
     {
@@ -288,14 +259,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota C-HR XSE AWD Premium",
-      "vin": "JTMAAAAD0VJ032795",
-      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/new/52e2ea54810a.html",
-      "year": 2027,
+      "name": "2026 Toyota Tundra SR",
+      "vin": "5TFLA5DB7TX465213",
+      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/new/208c4d76a951.html",
+      "year": 2026,
       "make": "Toyota",
-      "model": "C-HR",
+      "model": "Tundra",
       "condition": "new",
-      "price": 57451.0,
+      "price": 64691.0,
       "price_currency": "CAD"
     },
     {
@@ -306,7 +277,7 @@
       "make": "Toyota",
       "model": "C-HR",
       "condition": "new",
-      "price": 57451.0,
+      "price": 54951.0,
       "price_currency": "CAD"
     },
     {
