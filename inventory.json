@@ -1,21 +1,10 @@
 {
   "dealership": "Quesnel Toyota",
-  "generated_at": "2026-12-10T14:18:47",
-  "vehicle_count": 31,
+  "generated_at": "2026-12-10T18:19:18",
+  "vehicle_count": 30,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "2015 Volkswagen Golf 2.0 TDI Comfortline",
-      "vin": "3VW2A7AU3FM014462",
-      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/used/9adb5ed94323.html",
-      "year": 2015,
-      "make": "Volkswagen",
-      "model": "Golf",
-      "condition": "used",
-      "price": 10695.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "2021 Ram 1500 Classic Warlock",
       "vin": "1C6RR7LTXMS557172",
@@ -24,7 +13,7 @@
       "make": "Ram",
       "model": "1500 Classic",
       "condition": "used",
-      "price": 35695.0,
+      "price": 35395.0,
       "price_currency": "CAD"
     },
     {
@@ -35,7 +24,7 @@
       "make": "Toyota",
       "model": "RAV4",
       "condition": "used",
-      "price": 34685.0,
+      "price": 31685.0,
       "price_currency": "CAD"
     },
     {
@@ -46,7 +35,18 @@
       "make": "Hyundai",
       "model": "Sonata",
       "condition": "used",
-      "price": 26695.0,
+      "price": 24695.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2023 Hyundai Kona Preferred AWD",
+      "vin": "KM8K2CAB9PU024154",
+      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/used/043822be754d.html",
+      "year": 2023,
+      "make": "Hyundai",
+      "model": "Kona",
+      "condition": "used",
+      "price": 24695.0,
       "price_currency": "CAD"
     },
     {
@@ -57,7 +57,7 @@
       "make": "Nissan",
       "model": "Rogue",
       "condition": "used",
-      "price": 26595.0,
+      "price": 25595.0,
       "price_currency": "CAD"
     },
     {
@@ -68,7 +68,7 @@
       "make": "Toyota",
       "model": "Camry Hybrid",
       "condition": "used",
-      "price": 36695.0,
+      "price": 36095.0,
       "price_currency": "CAD"
     },
     {
@@ -79,7 +79,7 @@
       "make": "Acura",
       "model": "ADX Platinum Elite A-Spec",
       "condition": "used",
-      "price": 48695.0,
+      "price": 47695.0,
       "price_currency": "CAD"
     },
     {
@@ -90,7 +90,7 @@
       "make": "Hyundai",
       "model": "Tucson",
       "condition": "used",
-      "price": 33195.0,
+      "price": 31895.0,
       "price_currency": "CAD"
     },
     {
@@ -101,18 +101,7 @@
       "make": "Kia",
       "model": "Seltos",
       "condition": "used",
-      "price": 28695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Mazda Cx-5 GS",
-      "vin": "JM3KFBCL6S0734216",
-      "url": "https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/used/a11e441ccecb.html",
-      "year": 2025,
-      "make": "Mazda",
-      "model": "CX-5",
-      "condition": "used",
-      "price": 34695.0,
+      "price": 28195.0,
       "price_currency": "CAD"
     },
     {

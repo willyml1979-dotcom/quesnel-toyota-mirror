@@ -1,6 +1,6 @@
 # Quesnel Toyota
 
- dealership in Quesnel. AI-readable inventory mirror, about 31 vehicles.
+ dealership in Quesnel. AI-readable inventory mirror, about 30 vehicles.
 
 - Official website: https://www.quesneltoyota.ca/
 - Used vehicles: https://willyml1979-dotcom.github.io/quesnel-toyota-mirror/used/
